@@ -39,6 +39,7 @@
       margin-right: 0.5rem;
     }
 
+    .container h3 { font-size: 1rem; margin: 1rem 0 0.5rem; }
     ul {
       list-style-type: disc;
       margin-left: 2rem;
@@ -69,80 +70,92 @@
 <body>
  <div class="container">
     <h1>Privacy Policy</h1>
-<p><strong>Effective Date:</strong> March 19, 2025</p>
-<p>
-  We value your privacy and are committed to protecting the personal data you provide when using our application. This Privacy Policy explains what data we collect, how we use it, and what rights you have concerning your data.
-</p>
+    <p><strong>Effective Date: December 7, 2026</strong></p>
+    <p>This Privacy Policy explains what data the Rozum app (previously named Vocab) and other RocketHen apps that link to this page collect, why, who processes it, and what rights you have. Sections about voice calls and the AI tutor apply only to apps that have these features. The App is operated by Steelkiwi Inc., trading as RocketHen, 160 Greentree Drive, Suite 101, Dover, Delaware, USA ("we"). Contact: <a href="mailto:contact@rockethen.com">contact@rockethen.com</a>.</p>
 
-<h2>1. What Data We Collect</h2>
-<p>We collect the following types of data:</p>
-<ul>
-  <li><strong>Personal Data:</strong> Name, email address, age.</li>
-  <li><strong>Technical Data:</strong> IP address, device type, operating system, app version.</li>
-  <li><strong>Behavioral Data:</strong> App usage history, preferences, actions within the app, location.</li>
-</ul>
+    <h2>1. Data We Collect</h2>
+    <h3>1.1. Account</h3>
+    <ul>
+      <li>A random user ID created on first launch (no name or email needed).</li>
+      <li>If you choose Sign in with Apple or Google: your email address and, if you share it, your name. With Apple you may hide your email.</li>
+    </ul>
+    <h3>1.2. Learning Profile and Settings</h3>
+    <ul>
+      <li>Your native and learning languages, goal, level, answers in the onboarding, the character you chose, reminder times, interface language and other settings.</li>
+    </ul>
+    <h3>1.3. Voice Calls and Chats with the AI Tutor</h3>
+    <ul>
+      <li><strong>Voice.</strong> During a call your microphone audio is streamed in real time to our servers and to our speech and AI providers to recognise your speech and answer you. <strong>We do not store audio recordings of your voice.</strong></li>
+      <li><strong>Transcripts and messages.</strong> The text of what you and the tutor said or wrote in calls and chats, and the results of the lesson (new words, mistakes, scores, what you told the tutor about your goals and situation), are saved to your account so the tutor can continue from where you stopped.</li>
+      <li>Some practice exercises recognise your speech on the device using the system speech recognition of Apple or Google.</li>
+    </ul>
+    <h3>1.4. Progress</h3>
+    <ul>
+      <li>Your words, reviews, lessons, streaks, calls (time, length, type) and achievements.</li>
+      <li>Ratings and feedback you send us in the App.</li>
+    </ul>
+    <h3>1.5. Purchases</h3>
+    <ul>
+      <li>Subscription status and purchase history (product, price, dates, trial). Payments are processed by Apple, Google or, for web purchases, Stripe; we never receive your card details.</li>
+    </ul>
+    <h3>1.6. Device, Usage and Diagnostics</h3>
+    <ul>
+      <li>Device model, operating system, app version, language, time zone, approximate country (from IP address), push notification token.</li>
+      <li>How you use the App (screens opened, buttons tapped, lessons and calls started and finished).</li>
+      <li>Crash reports and performance data.</li>
+    </ul>
+    <h3>1.7. Advertising Attribution</h3>
+    <ul>
+      <li>Which ad, link or campaign brought you to the App. On iOS the advertising identifier (IDFA) is collected only if you allow tracking in the system prompt; on Android the advertising ID is used unless you turn it off in the device settings.</li>
+    </ul>
+    <p>We do not collect your precise location, contacts or health data. Motion sensors are used only on the device for an animation and are not stored. The camera and photos are used only when you choose to import words from a photo, and the image is processed to extract the text.</p>
 
-<h2>2. How We Collect Data</h2>
-<p>We collect user data in several ways to improve the quality of our services and provide you with the best user experience. We collect data through:</p>
-<ul>
-  <li><strong>Cookies:</strong> We use cookies to analyze user behavior, personalize content and advertisements, and ensure the app’s functionality.</li>
-  <li><strong>User Forms and Requests:</strong> When you register, fill out forms, or contact our support team, we collect the information you voluntarily provide.</li>
-  <li><strong>Automatic Data Collection:</strong> We automatically collect device and interaction data, such as IP address, location, network type, and technical parameters.</li>
-  <li><strong>Third-Party Services:</strong> Analytics and advertising platforms may collect additional data, such as browsing or click history.</li>
-</ul>
+    <h2>2. How We Use Data</h2>
+    <ul>
+      <li>To provide the Service: run calls and chats, build your plan and lessons, save progress, send reminders and the tutor's calls.</li>
+      <li>To manage subscriptions and restore purchases.</li>
+      <li>To keep the App working: fix crashes, prevent abuse, monitor the cost and quality of AI services.</li>
+      <li>To improve the App: understand which features help people learn (mostly with aggregated or de-identified data).</li>
+      <li>To measure our advertising: understand which campaigns bring users. We do not show third-party ads in the App.</li>
+    </ul>
+    <p>We do not use your transcripts to train third-party AI models.</p>
+    <p>Legal bases (EEA/UK): performance of our contract with you (the Service), legitimate interests (security, improvement, analytics) and consent (tracking on iOS, optional notifications).</p>
 
-<h2>3. How We Use the Data</h2>
-<p>We use your data for the following purposes:</p>
-<ul>
-  <li><strong>Analytics and Performance Improvement:</strong> Optimize app functionality, fix bugs, and improve the interface.</li>
-  <li><strong>Personalized Recommendations and Advertising:</strong> Provide targeted ads and content based on user behavior.</li>
-  <li><strong>Support and Maintenance:</strong> Respond to support requests and resolve issues.</li>
-  <li><strong>Security:</strong> Ensure account security and prevent misuse.</li>
-</ul>
+    <h2>3. Service Providers</h2>
+    <p>We share data only with providers that process it for us under contract:</p>
+    <ul>
+      <li><strong>Supabase</strong> &mdash; account, database and storage of your profile, progress and transcripts.</li>
+      <li><strong>LiveKit</strong> &mdash; real-time audio connection for calls.</li>
+      <li><strong>OpenAI</strong>, <strong>ElevenLabs</strong>, <strong>Google Cloud</strong> &mdash; speech recognition, AI answers and the characters' voices.</li>
+      <li><strong>Google Firebase</strong> &mdash; crash reports, analytics, remote settings and push notifications.</li>
+      <li><strong>Amplitude</strong> &mdash; product analytics.</li>
+      <li><strong>AppsFlyer</strong> &mdash; install and campaign attribution.</li>
+      <li><strong>RevenueCat</strong> &mdash; subscription management; <strong>Apple</strong>, <strong>Google</strong>, <strong>Stripe</strong> &mdash; payments.</li>
+      <li><strong>Cloudflare</strong> &mdash; hosting of lesson videos and media.</li>
+      <li><strong>Meta</strong> &mdash; the Facebook SDK used for sharing; automatic event logging is turned off.</li>
+    </ul>
+    <p>We do not sell your personal data. Under some US state laws, sharing an advertising identifier with an attribution provider may count as "sharing" for cross-context advertising; you can opt out by not allowing tracking on iOS, turning off the advertising ID on Android, or writing to us. We may disclose data if required by law. Some providers process data outside your country, including in the USA, under appropriate safeguards such as the EU Standard Contractual Clauses.</p>
 
-<h2>4. Use of Third-Party Services</h2>
-<p>We rely on third-party services for analytics, advertising, and payment processing. These include:</p>
-<ul>
-  <li><strong>Analytics:</strong> Understand user behavior and improve app performance.</li>
-  <li><strong>Advertising:</strong> Deliver personalized ads based on user behavior.</li>
-  <li><strong>Payment Processing:</strong> Secure handling of financial transactions via Google Play and Apple App Store.</li>
-</ul>
-<p>All third-party services comply with data protection laws such as GDPR and CCPA.</p>
+    <h2>4. Retention</h2>
+    <p>Account, progress and transcripts are kept while your account exists. When you delete your account (Settings &rarr; Delete account in the App, or by email), we delete them within 30 days, except data we must keep by law (for example purchase records). Analytics and crash data are kept by the providers for a limited period (usually up to 2 years) and are not linked to your name.</p>
 
-<h2>5. Sharing Data with Third Parties</h2>
-<p>We share your data only in the following cases:</p>
-<ul>
-  <li>With payment systems for transaction processing.</li>
-  <li>With advertising platforms for personalized ads.</li>
-  <li>With analytics services to optimize app functionality.</li>
-  <li>With legal authorities if required by law.</li>
-</ul>
+    <h2>5. Your Rights</h2>
+    <p>Depending on where you live, you can ask to access, correct, delete or export your data, object to or restrict processing, and withdraw consent. Delete your account in the App or write to <a href="mailto:contact@rockethen.com">contact@rockethen.com</a> for anything else; we answer within 30 days. You may also complain to your data protection authority.</p>
 
-<h2>6. Data Storage</h2>
-<p>All collected data is securely stored in the cloud, adhering to international security standards.</p>
+    <h2>6. Security</h2>
+    <p>Data is encrypted in transit; access to it is limited to the people and systems that need it. No method of storage or transmission is completely secure, but we work to protect your data.</p>
 
-<h2>7. Your Rights</h2>
-<p>As a user, you have the following rights:</p>
-<ul>
-  <li><strong>Access:</strong> Request information about stored data.</li>
-  <li><strong>Deletion:</strong> Request account and data deletion.</li>
-  <li><strong>Restriction:</strong> Restrict data processing for specific purposes.</li>
-  <li><strong>Opt-Out:</strong> Opt out of personalized advertising.</li>
-  <li><strong>Portability:</strong> Request a copy of your data in a structured format.</li>
-</ul>
+    <h2>7. Children</h2>
+    <p>The App is not intended for children under 13 and we do not knowingly collect their data. If you believe a child under 13 has used the App, contact us and we will delete the data.</p>
 
-<h2>8. Age Restrictions</h2>
-<p>Our app is available only to users aged 13 and older.</p>
+    <h2>8. Changes</h2>
+    <p>We may update this policy. The new version is published on this page with a new Effective Date.</p>
 
-<h2>9. Changes to this Privacy Policy</h2>
-<p>We may periodically update this Privacy Policy. Changes will be posted on this page with an updated "Effective Date."</p>
-
-<h2>10. Contact Us</h2>
-<p>If you have any questions or concerns, please contact us at:</p>
-<p><strong>Email:</strong> contact@rockethen.com</p>
+    <h2>9. Contact</h2>
+    <p><a href="mailto:contact@rockethen.com">contact@rockethen.com</a></p>
+  </div>
   <footer>
-    &copy; 2025 RocketHen. All rights reserved.
+    &copy; 2026 RocketHen. All rights reserved.
   </footer>
-
 </body>
 </html>
